@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add New Route"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/etRouteName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Route Name (e.g., Route D)"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etStopsCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Number of Stops"
+        android:inputType="number"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etDistance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Total Distance (e.g., 10.5 km)"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnSaveRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SAVE ROUTE"
+        android:backgroundTint="#1A237E"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

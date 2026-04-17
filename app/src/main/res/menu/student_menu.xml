@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_profile" android:title="Profile" />
+    <item android:id="@+id/menu_bus_booking" android:title="Bus Booking" />
+    <item android:id="@+id/menu_bus_tracking" android:title="Bus Tracking" />
+    <item android:id="@+id/menu_bus_schedule" android:title="Bus Schedule" />
+    <item android:id="@+id/menu_about_us" android:title="About Us" />
+    <item android:id="@+id/menu_our_team" android:title="Our Team" />
+    <item android:id="@+id/menu_project_desc" android:title="Project Description" />
+    <item android:id="@+id/menu_logout" android:title="Logout" />
+</menu>

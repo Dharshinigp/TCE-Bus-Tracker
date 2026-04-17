@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tce.bustracker">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="TCE Bus Tracker"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BusTrackingApp">
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.UserSelectionActivity" />
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.SignupActivity" />
+        <activity android:name=".activities.AdminDashboardActivity" />
+        <activity android:name=".activities.StudentDashboardActivity" />
+        <activity android:name=".activities.FacultyDashboardActivity" />
+        <activity android:name=".activities.DriverDashboardActivity" />
+        <activity android:name=".activities.BusBookingActivity" />
+        <activity android:name=".activities.BusSelectionActivity" />
+        <activity android:name=".activities.LiveTrackingActivity" />
+        <activity android:name=".activities.RouteListActivity" />
+        <activity android:name=".activities.RouteMapActivity" />
+        <activity android:name=".activities.AboutUsActivity" />
+        <activity android:name=".activities.ScheduleActivity" />
+        <activity android:name=".activities.AlertsActivity" />
+        <activity android:name=".activities.HelpActivity" />
+        <activity android:name=".activities.ProfileActivity" />
+        <activity android:name=".activities.OurTeamActivity" />
+
+        <!-- Management Activities -->
+        <activity android:name=".activities.AddBusActivity" />
+        <activity android:name=".activities.AddRouteActivity" />
+        <activity android:name=".activities.AddDriverActivity" />
+        <activity android:name=".activities.AssignDriverActivity" />
+
+        <service
+            android:name=".services.BusTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+    </application>
+
+</manifest>
